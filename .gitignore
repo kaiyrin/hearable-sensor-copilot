@@ -1,0 +1,8 @@
+.venv/
+draft.ipynb
+data/
+reports
+.ENV
+.env
+
+
