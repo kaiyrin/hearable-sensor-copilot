@@ -1587,13 +1587,13 @@ INSERT INTO "register" VALUES('st_lsm6dsv80x','main','STATUS_CONTROLLER_MAINPAGE
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','EMB_FUNC_STATUS_MAINPAGE','0x49','R',NULL,'DS14764',78);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','FSM_STATUS_MAINPAGE','0x4A','R',NULL,'DS14764',78);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','MLC_STATUS_MAINPAGE','0x4B','R',NULL,'DS14764',79);
-INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_WAKE_UP_SRC','0x4C',NULL,'0x00','DS14764',79);
+INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_WAKE_UP_SRC','0x4C','R','0x00','DS14764',79);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','CTRL2_XL_HG','0x4D','R/W','0x00','DS14764',80);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','CTRL1_XL_HG','0x4E','R/W','0x00','DS14764',80);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','INTERNAL_FREQ_FINE','0x4F','R',NULL,'DS14764',81);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','FUNCTIONS_ENABLE','0x50','R/W','0x00','DS14764',82);
-INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_FUNCTIONS_ENABLE','0x52','R/W',NULL,'DS14764',83);
-INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_WAKE_UP_THS','0x53','R',NULL,'DS14764',83);
+INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_FUNCTIONS_ENABLE','0x52','R/W','0x00','DS14764',83);
+INSERT INTO "register" VALUES('st_lsm6dsv80x','main','HG_WAKE_UP_THS','0x53','R/W','0x00','DS14764',83);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','INACTIVITY_DUR','0x54','R/W','0x04','DS14764',84);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','INACTIVITY_THS','0x55','R/W','0x00','DS14764',85);
 INSERT INTO "register" VALUES('st_lsm6dsv80x','main','TAP_CFG0','0x56','R/W','0x00','DS14764',86);
