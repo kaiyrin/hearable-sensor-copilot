@@ -7270,8 +7270,8 @@ INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','STATUS_REG','GDA_EIS
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','STATUS_REG','GDA_EIS',1,'a new set of data is available at gyroscope output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','STATUS_REG','OIS_DRDY',0,'no set of data (accelerometer or gyroscope) available on OIS chain');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','STATUS_REG','OIS_DRDY',1,'a new set of data (accelerometer or gyroscope) is available on OIS chain');
-INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','XLDA_OIS',0,'no set of data available at gyroscope OIS output');
-INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','XLDA_OIS',1,'a new set of data is available at gyroscope output');
+INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','XLDA_OIS',0,'no set of data available at accelerometer OIS output');
+INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','XLDA_OIS',1,'a new set of data is available at accelerometer output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','GDA_OIS',0,'no set of data available at gyroscope OIS output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','GDA_OIS',1,'a new set of data is available at gyroscope output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','WAKE_UP_SRC','Z_WU',0,'wake-up event on Z-axis not detected');
@@ -7469,7 +7469,7 @@ INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','MD2_CFG','INT2_SLEEP
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','HAODR_CFG','HAODR_SEL',0,'ODR set 15, 30, 60, 120, 240, 480, 960, 1920, 3840, 7680 Hz');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','HAODR_CFG','HAODR_SEL',1,'ODR set 15.625, 31.25, 62.5, 125, 250, 500, 1000, 2000, 4000, 8000 Hz');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','HAODR_CFG','HAODR_SEL',2,'ODR set 12.5, 25, 50, 100, 200, 400, 800, 1600, 3200, 6400 Hz');
-INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',0,'disabled');
+INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',0,'execution of the embedded functions is enabled');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',1,'embedded functions execution trigger is not generated anymore and all initialization procedures are forced when this bit is set back to 0');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','EMB_FUNC_CFG','EMB_FUNC_IRQ_MASK_XL_SETTL',0,'disabled');
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','EMB_FUNC_CFG','EMB_FUNC_IRQ_MASK_XL_SETTL',1,'masks execution trigger of the embedded functions until accelerometer filter settling ends');
@@ -8249,8 +8249,8 @@ INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','STATUS_REG','GDA_EIS
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','STATUS_REG','GDA_EIS',1,'a new set of data is available at gyroscope output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','STATUS_REG','OIS_DRDY',0,'no set of data (accelerometer or gyroscope) available on OIS chain');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','STATUS_REG','OIS_DRDY',1,'a new set of data (accelerometer or gyroscope) is available on OIS chain');
-INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','XLDA_OIS',0,'no set of data available at gyroscope OIS output');
-INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','XLDA_OIS',1,'a new set of data is available at gyroscope output');
+INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','XLDA_OIS',0,'no set of data available at accelerometer OIS output');
+INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','XLDA_OIS',1,'a new set of data is available at accelerometer output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','GDA_OIS',0,'no set of data available at gyroscope OIS output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','GDA_OIS',1,'a new set of data is available at gyroscope output');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','WAKE_UP_SRC','Z_WU',0,'wake-up event on Z-axis not detected');
@@ -8448,7 +8448,7 @@ INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','MD2_CFG','INT2_SLEEP
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','HAODR_CFG','HAODR_SEL',0,'ODR set 15, 30, 60, 120, 240, 480, 960, 1920, 3840, 7680 Hz');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','HAODR_CFG','HAODR_SEL',1,'ODR set 15.625, 31.25, 62.5, 125, 250, 500, 1000, 2000, 4000, 8000 Hz');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','HAODR_CFG','HAODR_SEL',2,'ODR set 12.5, 25, 50, 100, 200, 400, 800, 1600, 3200, 6400 Hz');
-INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',0,'disabled');
+INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',0,'execution of the embedded functions is enabled');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','EMB_FUNC_CFG','EMB_FUNC_DISABLE',1,'embedded functions execution trigger is not generated anymore and all initialization procedures are forced when this bit is set back to 0');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','EMB_FUNC_CFG','EMB_FUNC_IRQ_MASK_XL_SETTL',0,'disabled');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','EMB_FUNC_CFG','EMB_FUNC_IRQ_MASK_XL_SETTL',1,'masks execution trigger of the embedded functions until accelerometer filter settling ends');
@@ -9903,7 +9903,7 @@ INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','por_detected'
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','error_code',0,'no error is reported');
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','error_code',1,'error in Register ACC_CONF');
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','error_code',2,'error in Register GYR_CONF');
-INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','error_code',3,'error in Registers ACC_GYR & GYR_CONF');
+INSERT INTO "register_value" VALUES('bosch_bmi270','main','EVENT','error_code',3,'error in Registers ACC_CONF & GYR_CONF');
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','WR_GEST_ACT','wr_gest_out',0,'Unknown gesture');
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','WR_GEST_ACT','wr_gest_out',1,'Push arm down gesture');
 INSERT INTO "register_value" VALUES('bosch_bmi270','main','WR_GEST_ACT','wr_gest_out',2,'Pivot up gesture');
@@ -11430,28 +11430,28 @@ INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_59
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_59','PADS_PIN7_PE_TRIM_D2A',1,'Enabled');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_PIN7_CS_PUD_TRIM_D2A',0,'Down');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_PIN7_CS_PUD_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PE_TRIM_D2A',0,'Down');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PE_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PUD_TRIM_D2A',0,'Not enabled');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PUD_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PE_TRIM_D2A',0,'Not enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PE_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PUD_TRIM_D2A',0,'Down');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_CS_PUD_TRIM_D2A',1,'Up');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX_SCLK_TP2_FROM_PAD_DISABLE_TRIM_D2A',0,'Set to 0 if not using I2C master mode');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX_SCLK_TP2_FROM_PAD_DISABLE_TRIM_D2A',1,'Set to 1 if using I2C master mode');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PE_TRIM_D2A',0,'Down');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PE_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PUD_TRIM_D2A',0,'Not enabled');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PUD_TRIM_D2A',1,'Enabled');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PE_TRIM_D2A',0,'Down');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PE_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PUD_TRIM_D2A',0,'Not enabled');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PUD_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PE_TRIM_D2A',0,'Not enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PE_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PUD_TRIM_D2A',0,'Down');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_60','PADS_AUX1_SCLK_PUD_TRIM_D2A',1,'Up');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PE_TRIM_D2A',0,'Not enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PE_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PUD_TRIM_D2A',0,'Down');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDI_PUD_TRIM_D2A',1,'Up');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDO_PE_TRIM_D2A',0,'Not enabled');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDO_PE_TRIM_D2A',1,'Enabled');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDO_PUD_TRIM_D2A',0,'Down');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_AUX1_SDO_PUD_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PE_TRIM_D2A',0,'Down');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PE_TRIM_D2A',1,'Up');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PUD_TRIM_D2A',0,'Not enabled');
-INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PUD_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PE_TRIM_D2A',0,'Not enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PE_TRIM_D2A',1,'Enabled');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PUD_TRIM_D2A',0,'Down');
+INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_61','PADS_INT1_PUD_TRIM_D2A',1,'Up');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_62','PADS_INT2_PE_TRIM_D2A',0,'Not enabled');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_62','PADS_INT2_PE_TRIM_D2A',1,'Enabled');
 INSERT INTO "register_value" VALUES('tdk_icm45605','ipreg_bar','IPREG_BAR_REG_62','PADS_INT2_PUD_TRIM_D2A',0,'Down');
@@ -11682,6 +11682,9 @@ INSERT INTO "register_value" VALUES('st_lsm6dsv16x','advanced_page_2','EXT_FORMA
 INSERT INTO "register_value" VALUES('st_lsm6dsv16x','advanced_page_2','EXT_FORMAT','EXT_FORMAT_SEL',1,'3-byte format');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','advanced_page_2','EXT_FORMAT','EXT_FORMAT_SEL',0,'2-byte format');
 INSERT INTO "register_value" VALUES('st_lsm6dsv32x','advanced_page_2','EXT_FORMAT','EXT_FORMAT_SEL',1,'3-byte format');
+INSERT INTO "register_value" VALUES('st_lsm6dsv16x','main','UI_STATUS_REG_OIS','GYRO_SETTLING',1,'gyroscope output is in the settling phase');
+INSERT INTO "register_value" VALUES('st_lsm6dsv32x','main','UI_STATUS_REG_OIS','GYRO_SETTLING',1,'gyroscope output is in the settling phase');
+INSERT INTO "register_value" VALUES('st_lsm6dsv80x','main','UI_STATUS_REG','GYRO_SETTLING',1,'gyroscope output is in the settling phase');
 CREATE TABLE repo_pin (
                           repo_id     TEXT PRIMARY KEY NOT NULL,
                           url         TEXT NOT NULL,
